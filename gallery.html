@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community photo gallery | ISM Community</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="mast">
+      <a class="brand" href="index.html"><img class="emblem" src="images/ISM%20Icon.png" alt=""><span>ISM <small>Community</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#mission">Our mission</a>
+        <a href="index.html#project">Burial initiative</a>
+        <a href="burial-map.html">Burial map</a>
+        <a href="subscriptions.html">Donation</a>
+      </nav>
+      <a class="primary" href="index.html">Home</a>
+    </div>
+  </header>
+  <main class="wrap album" id="main">
+    <p class="eyebrow">Community life</p>
+    <h1>Our photo <em>gallery.</em></h1>
+    <div id="years" role="group" aria-label="Filter photos by year"></div>
+
+    <!-- Copy a section for each new event. Update data-year, date, title and images.
+         Add as many images as needed. Year filters and photo links are automatic. -->
+
+    <!--<section data-year="2025">
+      <p class="eyebrow"><time datetime="2023-09-15">September 15, 2023</time></p>
+      <h2>Community picnic</h2>
+      <div class="grid">
+        <img loading="lazy" src="images/p6.JPG" alt="Families enjoying a picnic outdoors">
+        <img loading="lazy" src="images/p7.JPG" alt="Children playing games at the picnic">
+      </div>
+    </section> -->
+    <section data-year="2024">
+      <p class="eyebrow"><time datetime="2024-05-03">May 3, 2024</time></p>
+      <h2>Community gathering</h2>
+      <div class="grid">
+        <img src="images/p4.JPG" alt="Women and children gathered beneath a tree">
+        <img src="images/p5.JPG" alt="Families posing together at an ISM gathering">
+        <img src="images/p3.JPG" alt="Community members standing together outside a building">
+        <img loading="lazy" src="images/p1.JPG" alt="Families gathering on a tree-lined street">
+      </div>
+    </section>
+    
+    <section data-year="Undated">
+      <p class="eyebrow">From the archives</p>
+      <h2>Community meal</h2>
+      <div class="grid">
+        <img loading="lazy" src="images/p2.JPG" alt="Community members sharing a meal together">
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><strong>Indiana Swahili Muslim Community</strong><a href="index.html#gallery">Back to community life</a></footer>
+  <dialog aria-label="Photo viewer">
+    <div class="slidehead">
+      <span id="position" aria-live="polite"></span>
+      <button autofocus id="close">Close</button>
+    </div>
+    <img id="photo" alt="">
+    <div class="controls">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+    </div>
+  </dialog>
+</body>
+</html>
